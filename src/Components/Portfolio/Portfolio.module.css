@@ -1,0 +1,30 @@
+.line3 {
+  background-color: rgb(13, 19, 122);
+  width: 100px;
+  height: 5px;
+  margin-top: 5px;
+}
+.icon {
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  background-color: rgb(40, 172, 137);
+  color: white;
+  text-align: center;
+  opacity: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.inner :hover {
+  opacity: 0.9;
+}
+.tall {
+  margin-bottom: 20px;
+}
+.dress2 {
+  color: rgb(5, 5, 86);
+}
